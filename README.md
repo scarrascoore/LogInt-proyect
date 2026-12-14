@@ -4,6 +4,9 @@
 
 LogInt es un entorno web interactivo para aprender lógica de programación, pensamiento computacional y diseño de algoritmos mediante pseudocódigo. Está dirigido a estudiantes, docentes y personas autodidactas que desean practicar los fundamentos de programación desde el navegador.
 
+[![Acceder a LogInt](https://img.shields.io/badge/LogInt-Ejecutar_aplicación-0875ED?style=for-the-badge&logo=vercel&logoColor=white)](https://logint-proyect.vercel.app/)
+
+
 ## Propósito educativo
 
 LogInt permite experimentar con algoritmos, observar sus resultados y desarrollar paso a paso la capacidad de expresar soluciones de forma lógica y estructurada. Su sintaxis está inspirada en PSeInt, pero LogInt no pretende ofrecer compatibilidad completa con todos sus perfiles o versiones.
