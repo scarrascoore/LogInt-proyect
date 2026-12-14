@@ -1,0 +1,14 @@
+Algoritmo Principal
+    Definir contador Como Entero
+    contador <- 100
+    Incrementar()
+    Incrementar()
+    Escribir "Principal: ", contador
+FinAlgoritmo
+
+SubProceso Incrementar()
+    Definir contador Como Entero
+    contador <- 1
+    contador <- contador + 1
+    Escribir "Local: ", contador
+FinSubProceso

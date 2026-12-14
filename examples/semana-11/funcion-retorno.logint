@@ -1,0 +1,11 @@
+Funcion resultado <- Sumar(a, b)
+    resultado <- a + b
+FinFuncion
+
+SubProceso r <- Doble(n)
+    r <- n * 2
+FinSubProceso
+
+Algoritmo Principal
+    Escribir "Declaraciones de ejemplo; aún no se invocan"
+FinAlgoritmo

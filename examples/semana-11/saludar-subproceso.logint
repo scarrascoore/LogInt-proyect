@@ -1,0 +1,9 @@
+SubProceso Saludar()
+    Escribir "Hola desde el subproceso"
+FinSubProceso
+
+Algoritmo Principal
+    Saludar()
+    Saludar()
+    Escribir "Fin del principal"
+FinAlgoritmo
